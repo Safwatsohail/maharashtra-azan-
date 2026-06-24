@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/splash_background">
+
+    <!-- Simple Islamic Background Elements -->
+    <!-- Top right crescent -->
+    <ImageView
+        android:id="@+id/pattern_1"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="100dp"
+        android:layout_marginEnd="50dp"
+        android:src="@drawable/islamic_pattern_1"
+        android:alpha="0.3" />
+
+    <!-- Bottom left dots -->
+    <ImageView
+        android:id="@+id/pattern_2"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginBottom="150dp"
+        android:layout_marginStart="40dp"
+        android:src="@drawable/islamic_pattern_2"
+        android:alpha="0.2" />
+
+    <!-- Center content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Your Logo - Premium Large Size -->
+        <ImageView
+            android:id="@+id/app_logo"
+            android:layout_width="280dp"
+            android:layout_height="280dp"
+            android:src="@drawable/logo"
+            android:scaleType="centerInside"
+            android:layout_marginBottom="50dp" />
+
+        <!-- Premium Gold Line Animation -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="30dp">
+
+            <!-- Elegant Gold Lines (Brighter) -->
+            <View
+                android:id="@+id/freq_bar_1"
+                android:layout_width="2dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_2"
+                android:layout_width="2dp"
+                android:layout_height="35dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_3"
+                android:layout_width="2dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_4"
+                android:layout_width="2dp"
+                android:layout_height="28dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_5"
+                android:layout_width="2dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_6"
+                android:layout_width="2dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_7"
+                android:layout_width="2dp"
+                android:layout_height="30dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_8"
+                android:layout_width="2dp"
+                android:layout_height="45dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_9"
+                android:layout_width="2dp"
+                android:layout_height="25dp"
+                android:layout_marginEnd="8dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+            <View
+                android:id="@+id/freq_bar_10"
+                android:layout_width="2dp"
+                android:layout_height="18dp"
+                android:background="@color/premium_gold_light"
+                android:alpha="1.0" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Quote at Bottom -->
+    <TextView
+        android:id="@+id/splash_quote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="80dp"
+        android:text="Never miss an Azan again"
+        android:textSize="18sp"
+        android:textStyle="italic"
+        android:textColor="@color/splash_quote"
+        android:fontFamily="serif"
+        android:letterSpacing="0.05"
+        android:alpha="0.95" />
+
+    <!-- Simple decorative line above quote -->
+    <View
+        android:layout_width="80dp"
+        android:layout_height="1dp"
+        android:layout_above="@id/splash_quote"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp"
+        android:background="@color/splash_accent"
+        android:alpha="0.7" />
+
+</RelativeLayout>

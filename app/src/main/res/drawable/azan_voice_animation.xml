@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="50dp"
+    android:viewportWidth="140"
+    android:viewportHeight="50">
+
+    <!-- Audio Frequency Bars Animation (like sound equalizer) -->
+
+    <!-- Bar 1 (Short) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.9"
+        android:pathData="M10,35 L18,35 L18,45 L10,45 Z" />
+
+    <!-- Bar 2 (Medium) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.8"
+        android:pathData="M22,25 L30,25 L30,45 L22,45 Z" />
+
+    <!-- Bar 3 (Tall) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.9"
+        android:pathData="M34,15 L42,15 L42,45 L34,45 Z" />
+
+    <!-- Bar 4 (Medium) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.7"
+        android:pathData="M46,30 L54,30 L54,45 L46,45 Z" />
+
+    <!-- Bar 5 (Very Tall - Center) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="1.0"
+        android:pathData="M58,5 L66,5 L66,45 L58,45 Z" />
+
+    <!-- Bar 6 (Tall) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.8"
+        android:pathData="M70,20 L78,20 L78,45 L70,45 Z" />
+
+    <!-- Bar 7 (Medium) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.9"
+        android:pathData="M82,28 L90,28 L90,45 L82,45 Z" />
+
+    <!-- Bar 8 (Tall) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.7"
+        android:pathData="M94,18 L102,18 L102,45 L94,45 Z" />
+
+    <!-- Bar 9 (Medium) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.8"
+        android:pathData="M106,32 L114,32 L114,45 L106,45 Z" />
+
+    <!-- Bar 10 (Short) -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.9"
+        android:pathData="M118,38 L126,38 L126,45 L118,45 Z" />
+</vector>

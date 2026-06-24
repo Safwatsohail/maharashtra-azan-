@@ -1,0 +1,25 @@
+# Azan Audio Files
+
+Place your 5 Azan audio files in this directory with the following names:
+
+REQUIRED FILES:
+- azan1.mp3 (your first Azan file)
+- azan2.mp3 (your second Azan file)
+- azan3.mp3 (your third Azan file)
+- azan4.mp3 (your fourth Azan file)
+- azan5.mp3 (your fifth Azan file)
+
+DROPDOWN MAPPING:
+- "Azan1" → plays azan1.mp3
+- "Azan2" → plays azan2.mp3
+- "Azan3" → plays azan3.mp3
+- "Azan4" → plays azan4.mp3
+- "Azan5" → plays azan5.mp3
+
+INSTRUCTIONS:
+1. Copy your 5 Azan files to this folder
+2. Name them exactly: azan1.mp3, azan2.mp3, azan3.mp3, azan4.mp3, azan5.mp3
+3. The app will automatically use the correct file for each voice selection
+4. If a specific file is missing, it will fallback to azan1.mp3
+
+The files should be in MP3, WAV, or other supported audio formats.

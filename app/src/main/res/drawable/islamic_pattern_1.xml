@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+
+    <!-- Simple Islamic crescent -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.3"
+        android:pathData="M40,10 C50,10 58,18 58,28 C58,38 50,46 40,46 C45,46 50,41 50,35 C50,29 45,24 40,24 C40,19 40,14 40,10 Z" />
+
+    <!-- Simple star -->
+    <path
+        android:fillColor="@color/splash_accent"
+        android:fillAlpha="0.4"
+        android:pathData="M25,55 L27,60 L32,60 L28,63 L30,68 L25,65 L20,68 L22,63 L18,60 L23,60 Z" />
+</vector>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base dimensions for phones (default) -->
+    
+    <!-- Margins and Padding -->
+    <dimen name="activity_margin">16dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="small_padding">8dp</dimen>
+    <dimen name="medium_padding">12dp</dimen>
+    <dimen name="large_padding">16dp</dimen>
+    
+    <!-- Card Dimensions -->
+    <dimen name="prayer_card_height">80dp</dimen>
+    <dimen name="jumaa_card_height">60dp</dimen>
+    <dimen name="next_prayer_card_height">100dp</dimen>
+    <dimen name="islamic_calendar_card_height">70dp</dimen>
+    <dimen name="card_corner_radius">15dp</dimen>
+    <dimen name="card_elevation">6dp</dimen>
+    
+    <!-- Text Sizes -->
+    <dimen name="prayer_name_text_size">18sp</dimen>
+    <dimen name="prayer_time_text_size">16sp</dimen>
+    <dimen name="next_prayer_name_size">20sp</dimen>
+    <dimen name="next_prayer_countdown_size">14sp</dimen>
+    <dimen name="islamic_date_text_size">16sp</dimen>
+    <dimen name="small_text_size">12sp</dimen>
+    <dimen name="medium_text_size">14sp</dimen>
+    <dimen name="large_text_size">18sp</dimen>
+    
+    <!-- Icon and Image Sizes -->
+    <dimen name="settings_icon_size">48dp</dimen>
+    <dimen name="settings_icon_padding">12dp</dimen>
+    <dimen name="prayer_icon_size">24dp</dimen>
+    
+    <!-- Spacing -->
+    <dimen name="card_spacing">12dp</dimen>
+    <dimen name="element_spacing">8dp</dimen>
+    <dimen name="section_spacing">16dp</dimen>
+    
+    <!-- Layout specific -->
+    <dimen name="prayer_cards_bottom_margin">120dp</dimen>
+    <dimen name="next_prayer_card_margin_top">20dp</dimen>
+</resources>

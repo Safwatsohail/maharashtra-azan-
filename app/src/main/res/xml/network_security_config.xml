@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Temporarily allow all traffic for debugging -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system"/>
+            <certificates src="user"/>
+        </trust-anchors>
+    </base-config>
+
+    <!-- Specific config for common test domains -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">httpbin.org</domain>
+        <domain includeSubdomains="true">google.com</domain>
+        <domain includeSubdomains="true">supabase.co</domain>
+        <domain includeSubdomains="true">anszxgjbzkvbgewlbbxz.supabase.co</domain>
+    </domain-config>
+</network-security-config>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "69325084751",
+    "project_id": "safwatt-12fb1",
+    "storage_bucket": "safwatt-12fb1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:69325084751:android:18692330c9c4a9c7c1b23a",
+        "android_client_info": {
+          "package_name": "com.maharashtra.azan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-qj1NL7FykJRDkfNSSZwIS1VuPzrZOyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

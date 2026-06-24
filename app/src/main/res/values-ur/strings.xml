@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Maharashtra Azan</string>
+    
+    <!-- Main Screen -->
+    <string name="next_prayer">اگلی نماز</string>
+    <string name="islamic_calendar">اسلامی کیلنڈر</string>
+    <string name="iqamah_after">اقامت</string>
+    <string name="iqamah_at">اقامت</string>
+    <string name="mins">منٹ بعد</string>
+    <string name="in_time">میں</string>
+    
+    <!-- Prayer Names -->
+    <string name="fajr">فجر</string>
+    <string name="dhur">ظہر</string>
+    <string name="asr">عصر</string>
+    <string name="maghrib">مغرب</string>
+    <string name="isha">عشاء</string>
+    <string name="jumaa">جمعہ</string>
+    
+    <!-- Settings -->
+    <string name="settings">ترتیبات</string>
+    <string name="urdu_translation">اردو ترجمہ</string>
+    <string name="show_prayer_names_urdu">نماز کے نام اردو میں دکھائیں</string>
+    <string name="azan_volume">اذان کی آواز</string>
+    <string name="azan_voice">اذان کی آواز</string>
+    <string name="for_imams">اماموں کے لیے:</string>
+    <string name="password">پاس ورڈ</string>
+    <string name="submit">جمع کریں</string>
+</resources>
